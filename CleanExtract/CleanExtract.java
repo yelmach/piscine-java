@@ -16,7 +16,7 @@ public class CleanExtract {
                 continue;
             }
 
-            String[] subStr = trimmed.split("\\.");
+            String[] subStr = trimmed.split("\\.", -1);
 
             if (subStr.length == 3 || subStr.length == 2) {
                 res.add(subStr[1].trim());
