@@ -19,7 +19,9 @@ public class CleanExtract {
             String[] subStr = trimmed.split("\\.", -1);
 
             if (subStr.length == 3 || subStr.length == 2) {
-                res.add(subStr[1].trim());
+                if (!subStr[1].isEmpty()) {
+                    res.add(subStr[1].trim());
+                }
                 continue;
             }
 
