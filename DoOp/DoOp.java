@@ -1,7 +1,7 @@
 public class DoOp {
     public static String operate(String[] args) {
-        if (args.length < 3) {
-            return "it depend on the input.";
+        if (args.length != 3) {
+            return "Error";
         }
 
         String op = args[1];
