@@ -1,5 +1,3 @@
-package DoOp;
-
 public class ExerciseRunner {
     public static void main(String[] args) {
         System.out.println(DoOp.operate(new String[]{"1","+","2"}));
