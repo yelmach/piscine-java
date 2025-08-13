@@ -1,6 +1,5 @@
 import java.io.File;
 import java.util.LinkedList;
-import java.util.Queue;
 
 public class FileSearch {
     public static String searchFile(String fileName) {
