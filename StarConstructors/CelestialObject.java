@@ -1,5 +1,5 @@
 public class CelestialObject {
-    public String name;
+    public String name = "Soleil";
     public double x;
     public double y;
     public double z;
