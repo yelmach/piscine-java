@@ -29,9 +29,9 @@ public abstract class Character {
         return name;
     }
 
-    abstract void takeDamage(int damage);
+    public abstract void takeDamage(int damage);
 
-    abstract void attack(Character character);
+    public abstract void attack(Character character);
 
     public static String printStatus() {
         StringBuilder lines = new StringBuilder("------------------------------------------\n");
