@@ -37,17 +37,17 @@ public class Character {
     }
 
     public static String printStatus() {
-        String lines = "------------------------------------------\n";
+        StringBuilder lines = new StringBuilder("------------------------------------------\n");
         if (allCharacters.isEmpty()) {
-            lines += "Nobody's fighting right now !\n";
+            lines.append("Nobody's fighting right now !\n");
         } else {
-            lines += "Characters currently fighting : \n";
+            lines.append("Characters currently fighting :\n");
             for (Character character : allCharacters) {
-                lines += String.format(" - %s%n", character.toString());
+                lines.append(String.format(" - %s%n", character.toString()));
             }
         }
-        lines += "------------------------------------------\n";
-        return lines;
+        lines.append("------------------------------------------\n");
+        return lines.toString();
     }
 
     public static Character fight(Character ch1, Character ch2) {
