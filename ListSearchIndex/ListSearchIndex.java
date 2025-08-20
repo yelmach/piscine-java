@@ -30,7 +30,7 @@ public class ListSearchIndex {
     
     public static List<Integer> findAllIndexes(List<Integer> list, Integer value) {
         List<Integer> indexes = new ArrayList<>();
-        if (list == null) {
+        if (list == null || list.isEmpty()) {
             return indexes;
         }
         int idx = 0;
