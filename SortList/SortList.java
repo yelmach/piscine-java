@@ -1,0 +1,18 @@
+import java.util.List;
+import java.util.ArrayList;
+import java.util.Comparator;
+
+public class SortList {
+
+    public static List<Integer> sort(List<Integer> list) {
+        List<Integer> mutList = new ArrayList<>(list);
+        mutList.sort(null);
+        return mutList;
+    }
+
+    public static List<Integer> sortReverse(List<Integer> list) {
+        List<Integer> mutList = new ArrayList<>(list);
+        mutList.sort(Comparator.reverseOrder());
+        return mutList;
+    }
+}
