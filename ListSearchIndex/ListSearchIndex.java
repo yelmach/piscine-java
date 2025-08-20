@@ -41,9 +41,6 @@ public class ListSearchIndex {
             idx++;
         }
 
-        if (indexes.isEmpty()) {
-            return null;
-        }
         return indexes;
     }
 }
