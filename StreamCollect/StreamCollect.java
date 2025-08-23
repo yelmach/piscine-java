@@ -11,6 +11,6 @@ public class StreamCollect {
     }
 
     public static String orderAndConcatWithSharp(Stream<String> s) {
-        return s.sorted().collect(Collectors.joining(" # ", "##{", "}"));
+        return s.sorted().collect(Collectors.joining(" # ", "{", "}"));
     }
 }
