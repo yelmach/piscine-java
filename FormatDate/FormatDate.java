@@ -8,7 +8,7 @@ public class FormatDate {
     public static String formatToFullText(LocalDateTime dateTime) {
         if (dateTime == null) return null;
 
-        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("'Le' dd MMMM'.' 'de l''an' yyyy 'à' HH'h'mm'm et' ss's'",Locale.FRENCH);
+        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("'Le' dd MMM'.' 'de l''an' yyyy 'à' HH'h'mm'm et' ss's'", Locale.FRENCH);
         return dateTime.format(formatter);
     }
 
