@@ -2,7 +2,7 @@ public class Excalibur {
     private static Excalibur instance;
     private String name;
 
-    public Excalibur(String name) {
+    private Excalibur(String name) {
         this.name = name;
 
     }
